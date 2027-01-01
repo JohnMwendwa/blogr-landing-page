@@ -373,7 +373,10 @@ header .desktop__menu .buttons button {
   transition: all 0.3s ease;
 }
 
-header .desktop__menu .buttons .login:hover {
+header .desktop__menu .buttons .login:hover,
+header .desktop__menu .buttons .login:focus-visible {
+  background-color: var(--white);
+  color: var(--light-red);
   outline: 1px solid var(--white);
 }
 
